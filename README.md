@@ -1,30 +1,19 @@
-﻿# iWorkRemote LMS
+# iWorkRemote LMS
 
 A scalable Learning Management System for iWorkRemote.
 
-## Technology Stack
+**Product brand:** iWorkRemote  
+**Implementation provider:** Jaye Vinch Consults
 
-- React
-- Vite
-- TypeScript
-- Tailwind CSS
-- Node.js
-- Express
-- PostgreSQL
-- Prisma
-- pnpm
+## Workspace
 
-## Project Structure
-
-- apps/web: Frontend application
-- apps/api: Backend API
-- packages/shared: Shared types and utilities
-- packages/config: Shared configurations
-- prisma: Database schema and migrations
-- docs: Product and technical documentation
+- apps/web — React, Vite, and TypeScript frontend
+- apps/api — Express and TypeScript backend
+- packages/shared — shared types and utilities
+- packages/config — shared TypeScript configuration
+- prisma — database schema and migrations
+- docs — product and engineering documentation
 
 ## Development
 
-Install dependencies:
-
-    pnpm install
+See [docs/development.md](docs/development.md) for setup and quality-check commands.
