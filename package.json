@@ -1,12 +1,20 @@
-﻿{
+{
   "name": "iworkremote-lms",
   "version": "1.0.0",
   "private": true,
   "packageManager": "pnpm@12.29.0",
   "scripts": {
-    "dev": "pnpm --parallel --filter './apps/*' dev",
-    "build": "pnpm --recursive --if-present build",
-    "lint": "pnpm --recursive --if-present lint",
-    "typecheck": "pnpm --recursive --if-present typecheck"
+    "dev": "pnpm --parallel --filter @iworkremote/web --filter @iworkremote/api dev",
+    "dev:web": "pnpm --filter @iworkremote/web dev",
+    "dev:api": "pnpm --filter @iworkremote/api dev",
+    "build": "pnpm -r build",
+    "lint": "pnpm -r lint",
+    "typecheck": "pnpm -r typecheck",
+    "test": "pnpm -r test",
+    "clean": "pnpm -r exec rm -rf dist"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.0",
+    "prettier": "^3.6.0"
   }
 }
